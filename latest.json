@@ -1,11 +1,11 @@
 {
-  "version": "v1.14.0",
-  "notes": "- Neu im Mietwagenbereich: Erinnerungen an den Mieter schicken, per E-Mail oder WhatsApp. Der Knopf „Erinnern“ steht bei jeder fälligen Rate und im geöffneten Mietvertrag.\n- Vier Anlässe zur Auswahl: offene Raten, die nächste Rate, die anstehende Rückgabe oder eine eigene Nachricht. Text, Betreff und Anrede sind schon ausgefüllt und lassen sich vor dem Senden ändern.\n- Bei offenen Raten stehen die einzelnen Raten, die Summe und Ihre Bankverbindung gleich mit in der Nachricht.\n- Wurde schon einmal an eine Zahlung erinnert, ist die zweite Erinnerung von selbst etwas deutlicher formuliert.\n- In der Liste der fälligen Raten sehen Sie, wann zuletzt erinnert wurde. Im Mietvertrag stehen alle verschickten Erinnerungen, und jede steht auch im Protokoll.\n- Neu im Mietvertrag: Dateien anfügen. Zum Beispiel den unterschriebenen Mietvertrag, Führerschein und Ausweis des Mieters, das Übergabeprotokoll oder Fotos von Schäden. PDF, Fotos, Word und Excel, auch mehrere auf einmal.\n- Die angefügten Dateien stehen im geöffneten Mietvertrag unter „Unterlagen“ und lassen sich mit einem Klick öffnen. In der Liste der Mietverträge sehen Sie, wie viele Dateien dabei sind.\n- Neu: Rechnung direkt aus dem Mietvertrag. Der Knopf „Rechnung“ steht bei jeder Rate. Kunde, Fahrzeug, Zeitraum und Betrag sind schon ausgefüllt, Sie müssen nur noch prüfen und fertigstellen.\n- Im Ratenplan steht bei jeder Rate die Rechnungsnummer. So wird keine Rate doppelt berechnet.",
-  "pub_date": "2026-12-28T14:20:33Z",
+  "version": "v1.14.1",
+  "notes": "- Neu im Fahrzeugbestand: der Status „Vermietet“. Er steht in der Liste als eigener Reiter und lässt sich am Fahrzeug auswählen.\n- Der Status ist mit dem Mietwagenbereich verbunden: Läuft für ein Fahrzeug ein Mietvertrag, steht es im Bestand von selbst auf „Vermietet“. Mit der eingetragenen Rückgabe wird es wieder „Verfügbar“.\n- Dafür im Mietwagenbereich beim Mietfahrzeug das passende „Fahrzeug aus dem Bestand“ auswählen. Mietfahrzeuge mit gleicher Fahrgestellnummer wurden schon zugeordnet.",
+  "pub_date": "2026-12-28T16:21:37Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSekVTdXNEaUVwRUhqUzV2YVJacnJNeWRaZjhnbXRFQzlVUW50anQ2bVAwQXlWTTBLZHYvbUVuWHdUdUNvaXdITnZiV2xaZ1MzbVluRlo1S0N3WjRQQXd3dC90WnliVFFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDY3NjEwCWZpbGU6QXV0b2hhdXMgSW52ZW50dXJfMS4xNC4wX3g2NC1zZXR1cC5leGUKL1FuZ2xkSzY0TEcxUk5PM0ZoNlpWZmNqTVFUVExmOXM1UVpxaTJrNElER1FhNUU5cDN5M1A2bExLejlrakxSV1V5MzZBL0cwaTRTdFdQdUI2UlMwQmc9PQo=",
-      "url": "https://github.com/serfur55/autohaus-inventur-releases/releases/download/v1.14.0/Autohaus.Inventur_1.14.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSekVTdXNEaUVwRUFPeVZvbXo5R0RPb2VTV3YvUkZJQkdTK0srakVEb3I3WFZzY1QxRm45ak8vbjk0aHhMYjJFMEZwbkVNeUlwL0w5ZkduZTRxYjdVZDdsbnpoUDZDOWc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDc0ODg2CWZpbGU6QXV0b2hhdXMgSW52ZW50dXJfMS4xNC4xX3g2NC1zZXR1cC5leGUKU0sveEtHVThPUllKSFBQSXc5WVNjbFJKemdYMlB2WWE5YlhYMDNCdEhWUHR4MnV0Z1lNYXF2cFpnMHl4YSt3RWg4Mmd2NnhIM0J5K1JCY0ZnbmFJQmc9PQo=",
+      "url": "https://github.com/serfur55/autohaus-inventur-releases/releases/download/v1.14.1/Autohaus.Inventur_1.14.1_x64-setup.exe"
     }
   }
 }
